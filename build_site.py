@@ -17,19 +17,26 @@ def public(t, stream_url=None):
     d = {"id": t["id"], "title": t["title"], "artist": artist, "album": t.get("album",""),
          "duration": float(t.get("duration",0)), "artworkURL": t.get("artworkURL"),
          "albumArtworkURL": t.get("albumArtworkURL") or t.get("artworkURL"),
-         "format": "m4a", "audioQuality": t.get("audioQuality","HIGH"),
+         "format": t.get("format","m4a"), "audioQuality": t.get("audioQuality","HIGH"),
          "authenticity": t.get("authenticity","real")}
     if stream_url: d["streamURL"] = stream_url
     return d
 tracks_out=[]
 for t in TRACKS:
-    try:
-        url = get_url(t["youtubeVideoId"])
-    except Exception as e:
-        print(f"WARN {t['id']}: {e}", file=sys.stderr); continue
+    # Direct source (e.g. unreleased.world / pillows): no expiry, no yt-dlp needed.
+    if t.get("streamURL"):
+        url = t["streamURL"]
+        fmt = t.get("format","mp3")
+        codec = t.get("codec", fmt)
+    else:
+        try:
+            url = get_url(t["youtubeVideoId"])
+        except Exception as e:
+            print(f"WARN {t['id']}: {e}", file=sys.stderr); continue
+        fmt, codec = "m4a", "aac"
     tracks_out.append(public(t, url))
-    stream = {"url": url, "format": "m4a", "quality": "HIGH", "audioQuality": t.get("audioQuality","HIGH"),
-              "codec": "aac", "container": "none", "manifest": "none"}
+    stream = {"url": url, "format": fmt, "quality": "HIGH", "audioQuality": t.get("audioQuality","HIGH"),
+              "codec": codec, "container": "none", "manifest": "none"}
     d = os.path.join(ROOT, "stream", t["id"]); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(json.dumps(stream))
     print(t["id"], "ok", url[:60])

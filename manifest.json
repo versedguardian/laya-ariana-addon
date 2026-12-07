@@ -1,0 +1,9 @@
+{
+  "id": "ariana-unreleased-best-quality",
+  "name": "Ariana Grande — Unreleased (Best Quality)",
+  "version": "0.1.0",
+  "resources": ["search", "stream"],
+  "allowDownloads": true,
+  "checkValidLossless": false,
+  "settings": []
+}

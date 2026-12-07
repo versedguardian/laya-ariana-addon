@@ -88,5 +88,51 @@
     "authenticity": "unconfirmed",
     "version": "full",
     "era": "thank u, next"
+  },
+  {
+    "id": "ariana-boyfriend-material",
+    "title": "Boyfriend Material",
+    "artist": "Ariana Grande",
+    "album": "Yours Truly (Outtake)",
+    "duration": 235,
+    "youtubeVideoId": "jsVNjEhlxSU",
+    "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "format": "m4a",
+    "audioQuality": "HIGH",
+    "authenticity": "unconfirmed",
+    "version": "V2",
+    "era": "yours truly"
+  },
+  {
+    "id": "ariana-nobody-does-it-better",
+    "title": "Nobody Does It Better",
+    "artist": "Ariana Grande",
+    "album": "Yours Truly (Outtake)",
+    "duration": 247,
+    "youtubeVideoId": "GdM6COelXtw",
+    "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "format": "m4a",
+    "audioQuality": "HIGH",
+    "authenticity": "unconfirmed",
+    "version": "V2",
+    "era": "yours truly"
+  },
+  {
+    "id": "ariana-do-you-love-me",
+    "title": "Do You Love Me?",
+    "artist": "Ariana Grande",
+    "album": "Yours Truly (Outtake)",
+    "duration": 214,
+    "youtubeVideoId": "koEMx_YHjXA",
+    "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "format": "m4a",
+    "audioQuality": "HIGH",
+    "authenticity": "unconfirmed",
+    "version": "V2",
+    "era": "yours truly",
+    "features": "Sky Blu & Dap Kings"
   }
 ]

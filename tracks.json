@@ -225,5 +225,50 @@
     "authenticity": "unconfirmed",
     "version": "V2",
     "era": "yours truly"
+  },
+  {
+    "id": "ariana-for-real",
+    "title": "For Real (Partial)",
+    "artist": "Ariana Grande",
+    "album": "Yours Truly (Outtake)",
+    "duration": 210,
+    "youtubeVideoId": "dFh-ijhcO7E",
+    "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "format": "m4a",
+    "audioQuality": "HIGH",
+    "authenticity": "unconfirmed",
+    "version": "partial",
+    "era": "yours truly"
+  },
+  {
+    "id": "ariana-oh-darling",
+    "title": "Oh Darling (Partial)",
+    "artist": "Ariana Grande",
+    "album": "Yours Truly (Outtake)",
+    "duration": 132,
+    "youtubeVideoId": "oiqdmlozHBs",
+    "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "format": "m4a",
+    "audioQuality": "HIGH",
+    "authenticity": "unconfirmed",
+    "version": "partial",
+    "era": "yours truly"
+  },
+  {
+    "id": "ariana-let-it-rain",
+    "title": "Let It Rain (Snippet)",
+    "artist": "Ariana Grande",
+    "album": "Demo CD (Outtake)",
+    "duration": 83,
+    "youtubeVideoId": "ge4kSZU-0vw",
+    "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/19/23/0a19235d-8bcc-76d4-58ca-61a65d928587/13UAAIM68293.rgb.jpg/1200x1200bb.jpg",
+    "format": "m4a",
+    "audioQuality": "HIGH",
+    "authenticity": "real",
+    "version": "snippet",
+    "era": "demo cd"
   }
 ]

@@ -1,0 +1,16 @@
+name: Health check
+# Replaces the old yt-dlp refresh workflow (deleted 2026-12-07): there are no
+# YouTube tracks left, so nothing expires and nothing needs refreshing.
+# This job just verifies every pillows stream URL is still alive.
+on:
+  schedule:
+    - cron: '0 14 * * *'  # daily 14:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 health_check.py

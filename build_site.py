@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
-"""Build GitHub Pages static addon site from tracks.json, refreshing itag 140 URLs.
-Run: python3 build_site.py  (in pages-site/ or repo root)
-Uses yt-dlp -f 140 (AAC, iOS-playable). URLs expire ~6h, so GitHub Actions
-runs this every 3h (see .github/workflows/refresh.yml).
+"""Build GitHub Pages static addon site from the single source of truth,
+../tracks.json (repo root). Copies it to pages-site/tracks.json (the file
+GitHub Pages serves, and the file the Cloudflare Worker fetches), then
+writes search/index.html and stream/<id>/index.html.
+
+All tracks are permanent direct files (pillows.su) — no yt-dlp, no expiry,
+nothing to refresh. The yt-dlp path below only exists for legacy
+youtubeVideoId tracks; there are currently none.
+Run: python3 build_site.py  (in pages-site/)
 """
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
-TRACKS = json.load(open(os.path.join(ROOT, "tracks.json")))
+SOURCE = os.path.join(ROOT, "..", "tracks.json")
+TRACKS = json.load(open(SOURCE))
+shutil.copyfile(SOURCE, os.path.join(ROOT, "tracks.json"))
 def get_url(video_id):
     out = subprocess.check_output(
         ["yt-dlp", "-f", "140", "--get-url", f"https://www.youtube.com/watch?v={video_id}"],

@@ -8,6 +8,7 @@ dead, so GitHub Actions (health.yml) can alert on it.
 Run: python3 health_check.py   (in pages-site/ or repo root, next to tracks.json)
 """
 import json, os, subprocess, sys
+from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TRACKS = json.load(open(os.path.join(ROOT, "tracks.json")))
@@ -29,6 +30,16 @@ for t in TRACKS:
         bad.append((t["id"], code))
 
 print(f"\n{len(TRACKS) - len(bad)}/{len(TRACKS)} stream URLs alive")
+# Record the result for the status page (status/index.html reads health.json).
+health = {
+    "checked_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    "total": len(TRACKS),
+    "alive": len(TRACKS) - len(bad),
+    "dead": [{"id": i, "code": c} for i, c in bad],
+}
+with open(os.path.join(ROOT, "health.json"), "w") as f:
+    json.dump(health, f, indent=2)
+print(f"Wrote health.json ({health['alive']}/{health['total']} alive)")
 if bad:
     print("DEAD:", ", ".join(f"{i} ({c})" for i, c in bad), file=sys.stderr)
     sys.exit(1)

@@ -1,0 +1,1210 @@
+{
+  "ariana-pink-champagne": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 205.212688
+  },
+  "ariana-nobody-does-it-better": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 246.408707
+  },
+  "ariana-do-you-love-me": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 213.345225
+  },
+  "ariana-higher": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 322,
+    "channels": 2,
+    "duration": 196.046077
+  },
+  "ariana-boyfriend-material": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 264,
+    "channels": 2,
+    "duration": 229.343492
+  },
+  "ariana-like-that-jada": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-voodoo-love": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 258,
+    "channels": 2,
+    "duration": 213.739683
+  },
+  "ariana-clarity": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 255,
+    "channels": 2,
+    "duration": 186.734875
+  },
+  "ariana-my-way": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 147.48
+  },
+  "ariana-oh-darling": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 260,
+    "channels": 2,
+    "duration": 144.457143
+  },
+  "ariana-la-vie-en-rose": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 192,
+    "channels": 2,
+    "duration": 199.77225
+  },
+  "ariana-for-real": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 238.915918
+  },
+  "ariana-remember": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 240.332
+  },
+  "ariana-human": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 192,
+    "channels": 2,
+    "duration": 197.763833
+  },
+  "ariana-let-it-rain": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 82.82
+  },
+  "ariana-more": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 265,
+    "channels": 2,
+    "duration": 251.704308
+  },
+  "ariana-on-top-of-everything": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 261,
+    "channels": 2,
+    "duration": 196.858776
+  },
+  "ariana-juice": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 198.646825
+  },
+  "ariana-treadmill": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 329,
+    "channels": 2,
+    "duration": 265.102222
+  },
+  "ariana-cocoon": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 332,
+    "channels": 2,
+    "duration": 309.939955
+  },
+  "ariana-in-the-moment": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-its-you": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 209.712
+  },
+  "ariana-bad-to-you": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 193.0649
+  },
+  "ariana-baby-loves": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 174.301854
+  },
+  "ariana-fantasize": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 207.4982
+  },
+  "ariana-nasty": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 256,
+    "channels": 2,
+    "duration": 169.482469
+  },
+  "ariana-complicated": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 286.3712
+  },
+  "ariana-ridiculous": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 180.062041
+  },
+  "ariana-not-ok": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 196.414678
+  },
+  "ariana-on-and-on": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 256,
+    "channels": 2,
+    "duration": 239.390125
+  },
+  "ariana-six-thirty": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 184.0592
+  },
+  "ariana-still-on-ur-mind": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 140.7866
+  },
+  "ariana-aint-about-what-you-got": {
+    "codec": "pcm_s16le",
+    "sampleRate": 44100,
+    "bitDepth": 16,
+    "bitrateKbps": 1411,
+    "channels": 2,
+    "duration": 200.0
+  },
+  "ariana-all-that": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 161.538458
+  },
+  "ariana-no-free-promo": {
+    "codec": "pcm_s16le",
+    "sampleRate": 44100,
+    "bitDepth": 16,
+    "bitrateKbps": 1411,
+    "channels": 2,
+    "duration": 218.45034
+  },
+  "ariana-test-drive": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 133.565229
+  },
+  "ariana-outgrown": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 183.829796
+  },
+  "ariana-ice-cream": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 195.0
+  },
+  "ariana-sweet-dreams": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 128.275873
+  },
+  "ariana-girl-is-mine": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 155.820884
+  },
+  "ariana-young-love": {
+    "codec": "pcm_s16le",
+    "sampleRate": 44100,
+    "bitDepth": 16,
+    "bitrateKbps": 1411,
+    "channels": 2,
+    "duration": 210.364082
+  },
+  "ariana-met-him-last-night": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 132.41381
+  },
+  "ariana-got-her-own": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 141.913042
+  },
+  "ariana-could-be-us": {
+    "codec": "pcm_f32le",
+    "sampleRate": 44100,
+    "bitDepth": 32,
+    "bitrateKbps": 2822,
+    "channels": 2,
+    "duration": 144.0
+  },
+  "ariana-confused": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 141.176531
+  },
+  "ariana-forever-boy": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 173.333333
+  },
+  "ariana-man-of-steel": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 323,
+    "channels": 2,
+    "duration": 252.818866
+  },
+  "ariana-ever-been": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 270,
+    "channels": 2,
+    "duration": 289.134875
+  },
+  "ariana-100": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 259,
+    "channels": 2,
+    "duration": 233.221224
+  },
+  "ariana-incline": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 259,
+    "channels": 2,
+    "duration": 226.208798
+  },
+  "ariana-keep-it-cool": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-soul-idea": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 362.476854
+  },
+  "ariana-brittle": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 117.6032
+  },
+  "ariana-bowzer": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 245.9072
+  },
+  "ariana-hi": {
+    "codec": "pcm_s16le",
+    "sampleRate": 44100,
+    "bitDepth": 16,
+    "bitrateKbps": 1411,
+    "channels": 2,
+    "duration": 220.465125
+  },
+  "ariana-dx7": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 226.5872
+  },
+  "ariana-he-had-it-comin": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 192,
+    "channels": 2,
+    "duration": 260.7865
+  },
+  "ariana-motivation": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 137.0804
+  },
+  "ariana-youre-my-only-shawty": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 260,
+    "channels": 2,
+    "duration": 197.717914
+  },
+  "ariana-hate-that-you-made-me-love-you": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 152.941188
+  },
+  "ariana-anti-shit": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 311.690979
+  },
+  "ariana-pink-rose": {
+    "codec": "pcm_f32le",
+    "sampleRate": 44100,
+    "bitDepth": 32,
+    "bitrateKbps": 2822,
+    "channels": 2,
+    "duration": 159.562698
+  },
+  "ariana-wifee": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 171.655625
+  },
+  "ariana-communicate": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 115.2
+  },
+  "ariana-home": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 142.135521
+  },
+  "ariana-90s-idea-number-three": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 243.829792
+  },
+  "ariana-tennis-ball": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 141.825057
+  },
+  "ariana-daydream-on-occasion": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 329,
+    "channels": 2,
+    "duration": 234.057143
+  },
+  "ariana-wanna-see-something-cool": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 236.1872
+  },
+  "ariana-rush-delivery": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 160,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-babymaking": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 211.2512
+  },
+  "ariana-made-of-these": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 285.3806
+  },
+  "ariana-pretty-girls-like-trap-music": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 259,
+    "channels": 2,
+    "duration": 226.069478
+  },
+  "ariana-jason-on-occasion": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 256,
+    "channels": 2,
+    "duration": 234.057156
+  },
+  "ariana-i-dont-want-to-be-alone-for-christmas": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 327,
+    "channels": 2,
+    "duration": 207.702494
+  },
+  "ariana-people-pleaser": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 263.349
+  },
+  "ariana-i-love-me": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 214,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-something-different": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 129.5792
+  },
+  "ariana-thrasher": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 249.8672
+  },
+  "ariana-oranges": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 173.3072
+  },
+  "ariana-what-would-you": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 180.7712
+  },
+  "ariana-wst-side-shawty": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 136.363628
+  },
+  "ariana-95-million": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 202.1792
+  },
+  "ariana-groovy-baby": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 179.1872
+  },
+  "ariana-lets-stay": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 123.2672
+  },
+  "ariana-i-like-your-part": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 199.4432
+  },
+  "ariana-dr-nick": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 142.7552
+  },
+  "ariana-tommy-p": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 130.2272
+  },
+  "ariana-sex": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 155.478708
+  },
+  "ariana-not-just-on-christmas": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 48.483265
+  },
+  "ariana-jedi-mind": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 128,
+    "channels": 2,
+    "duration": 144.914286
+  },
+  "ariana-international-friendship-day": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 247.484082
+  },
+  "ariana-chestnuts": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 122,
+    "channels": 2,
+    "duration": 186.943855
+  },
+  "ariana-winter-things": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 156.864
+  },
+  "ariana-do-dat": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 183.928163
+  },
+  "ariana-ambition": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 128,
+    "channels": 2,
+    "duration": 216.816327
+  },
+  "ariana-bad-for-you": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 121.7552
+  },
+  "ariana-hourglass": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 160,
+    "channels": 2,
+    "duration": 165.0155
+  },
+  "ariana-female": {
+    "error": "no audio stream",
+    "raw": {}
+  },
+  "ariana-welcome-to-christmas": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 64.574694
+  },
+  "ariana-rollercoaster": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 257,
+    "channels": 2,
+    "duration": 94.899955
+  },
+  "ariana-stick-around": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 326,
+    "channels": 2,
+    "duration": 165.093878
+  },
+  "ariana-forever-mine": {
+    "codec": "pcm_s24be",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 79.980979
+  },
+  "ariana-monster": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 201.600458
+  },
+  "ariana-have-yourself-a-merry-little-christmas": {
+    "codec": "pcm_s16le",
+    "sampleRate": 48000,
+    "bitDepth": 16,
+    "bitrateKbps": 1536,
+    "channels": 2,
+    "duration": 179.176792
+  },
+  "ariana-forever-more": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 64.945521
+  },
+  "ariana-you-got-it": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 192,
+    "channels": 2,
+    "duration": 192.214785
+  },
+  "ariana-merry-christmas-here-i-am": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 115.333333
+  },
+  "ariana-rainbow": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 152,
+    "channels": 2,
+    "duration": 470.857125
+  },
+  "ariana-fresh-white-tee": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 112.0592
+  },
+  "ariana-eternally": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 1,
+    "duration": 71.5472
+  },
+  "ariana-gloss": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 90.6485
+  },
+  "ariana-we-belong-together": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 107.9312
+  },
+  "ariana-handy-man": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 142.2272
+  },
+  "ariana-introezy": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 114.4832
+  },
+  "ariana-its-a": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 100.8032
+  },
+  "ariana-dan-e-elf-man": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 156.395104
+  },
+  "ariana-garden": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 137.0804
+  },
+  "ariana-lakortle": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-idea-2": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 215.0411
+  },
+  "ariana-neighborhood": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 106.318367
+  },
+  "ariana-everything-i-do": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 153.417732
+  },
+  "ariana-fuck-around-with-the-fuck-around": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 84.087604
+  },
+  "ariana-brandy-melville": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 110.0
+  },
+  "ariana-mane-thang": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 114.6083
+  },
+  "ariana-not-today": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 94.589388
+  },
+  "ariana-new-house-pop": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 79.1072
+  },
+  "ariana-organic-ooooooo": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 103.6592
+  },
+  "ariana-red-light": {
+    "error": "no audio stream",
+    "raw": {}
+  },
+  "ariana-the-wrong-one": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-end-up-with-you": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 99.8672
+  },
+  "ariana-pick-chords": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 127.9454
+  },
+  "ariana-lalala": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 75.509438
+  },
+  "ariana-lani": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 146.938776
+  },
+  "ariana-my-fault": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 90.352948
+  },
+  "ariana-shake-it": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 160.9619
+  },
+  "ariana-dont-waste-my-time": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-close-to-you": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": null
+  },
+  "ariana-i-dont-wanna-lie": {
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 175.9952
+  },
+  "ariana-nobody": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 179.9105
+  },
+  "ariana-first-time": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 192,
+    "channels": 2,
+    "duration": 214.279922
+  },
+  "ariana-wess": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 76.363628
+  },
+  "ariana-italliano": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 126.1184
+  },
+  "ariana-trapstar-nima": {
+    "codec": "pcm_s24le",
+    "sampleRate": 44100,
+    "bitDepth": 24,
+    "bitrateKbps": 2116,
+    "channels": 2,
+    "duration": 90.0
+  },
+  "ariana-my-heart-belongs-to-daddy": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 107.9267
+  },
+  "ariana-saturday-love": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 374.256325
+  },
+  "ariana-ok-now": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 246.382979
+  },
+  "ariana-dirty-love": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 128,
+    "channels": 2,
+    "duration": 160.936054
+  },
+  "ariana-sober": {
+    "codec": "pcm_s24le",
+    "sampleRate": 48000,
+    "bitDepth": 24,
+    "bitrateKbps": 2304,
+    "channels": 2,
+    "duration": 77.592417
+  },
+  "ariana-reflection": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 114.660136
+  },
+  "ariana-petal": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 68.4113
+  },
+  "ariana-take-care": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "bitDepth": null,
+    "bitrateKbps": 320,
+    "channels": 2,
+    "duration": 270.08
+  }
+}

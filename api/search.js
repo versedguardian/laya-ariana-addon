@@ -163,7 +163,9 @@ module.exports = async (req, res) => {
           i,
           s:
             scoreTrack(t, q, words) +
-            (losslessFirst && t.audioQuality === "LOSSLESS" ? 50 : 0),
+            // Lossless labels include "LOSSLESS 24-bit" / "LOSSLESS Hi-Res"
+            // (verified specs from ffprobe), so match on the prefix.
+            (losslessFirst && String(t.audioQuality || "").startsWith("LOSSLESS") ? 50 : 0),
         }))
         .filter((x) => x.s > 0)
         .sort((a, b) => b.s - a.s || a.i - b.i)

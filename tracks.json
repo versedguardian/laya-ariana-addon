@@ -15,7 +15,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/4bd3e2ce5384772d936ba222d4b7c877",
     "uw_uuid": "fb71df34-2c37-45f3-9511-ba3efc6766b1",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-pink-champagne",
@@ -33,7 +35,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/9913a3788158923c7c4cd1f8857f92ac",
     "uw_uuid": "6b981c7f-d24a-446b-8bd6-078b0306c96e",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-voodoo-love",
@@ -51,7 +55,9 @@
     "codec": "aac",
     "streamURL": "https://api.pillows.su/api/download/9e24a63fa9dc17227ca2d0e171d28ff4",
     "uw_uuid": "6454d0b8-a199-48a9-aca2-7957be98f01b",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 258
   },
   {
     "id": "ariana-ridiculous",
@@ -62,14 +68,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/04/fa/1e04fa35-29e3-2252-a6a0-b3438d5a1ef0/14UMGIM28137.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/04/fa/1e04fa35-29e3-2252-a6a0-b3438d5a1ef0/14UMGIM28137.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "my everything",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/e304bf00527486338e3f3540d4dd10a4",
     "uw_uuid": "20ed9f7f-dd49-4ea6-88bd-f98173a3d51d",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-higher",
@@ -87,7 +96,9 @@
     "codec": "aac",
     "streamURL": "https://api.pillows.su/api/download/9075d8972f4999f7639b1a0e34cf4fed",
     "uw_uuid": "8830c82b-deb5-4536-8cc7-1bac78b0c9a2",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 322
   },
   {
     "id": "ariana-juice",
@@ -98,14 +109,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "thank u, next",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/b9033072f660e993e7e5378bc36fb485",
     "uw_uuid": "acaf26bc-f39a-400d-8026-b1f7b7643914",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-boyfriend-material",
@@ -123,7 +137,9 @@
     "codec": "aac",
     "streamURL": "https://api.pillows.su/api/download/31916e08781ffccf3a4ebcd758d74034",
     "uw_uuid": "d0e247b5-55a3-4a37-86f0-e0edf33ae181",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 264
   },
   {
     "id": "ariana-nobody-does-it-better",
@@ -141,7 +157,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/b41561d1e5597c9e4f8d145c855481ed",
     "uw_uuid": "a2facd32-7d9a-49b1-a0b7-88f9a63e04e5",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-do-you-love-me",
@@ -160,7 +178,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/452b4c3bd94846a731944cdb77bd1068",
     "uw_uuid": "0d92dde3-eb72-46e5-9058-bc1af6b42511",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-remember",
@@ -178,7 +198,9 @@
     "streamURL": "https://api.pillows.su/api/download/31e373b507efb96462c2d3993fb882e8",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "47ff9d7f-84ed-48af-b953-7842dc303ffb"
+    "uw_uuid": "47ff9d7f-84ed-48af-b953-7842dc303ffb",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-bad-to-you",
@@ -197,7 +219,9 @@
     "streamURL": "https://api.pillows.su/api/download/d9b885ff78615c318a1f6ff9f600d077",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "58b0abd9-efad-4888-af15-08e64dc4d0d9"
+    "uw_uuid": "58b0abd9-efad-4888-af15-08e64dc4d0d9",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-clarity",
@@ -215,7 +239,9 @@
     "streamURL": "https://api.pillows.su/api/download/6ffa8f5a4221c539be6e0dabc24e2cb9",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "abc4f153-5632-4076-b27e-c0335d4cbd2b"
+    "uw_uuid": "abc4f153-5632-4076-b27e-c0335d4cbd2b",
+    "sampleRate": 44100,
+    "bitrateKbps": 255
   },
   {
     "id": "ariana-my-way",
@@ -233,7 +259,9 @@
     "streamURL": "https://api.pillows.su/api/download/c362d28e9625e2f151893ae311ba1bbd",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "f092d87f-5b6c-4895-bdbd-9b2b64115150"
+    "uw_uuid": "f092d87f-5b6c-4895-bdbd-9b2b64115150",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-fantasize",
@@ -251,7 +279,9 @@
     "streamURL": "https://api.pillows.su/api/download/527e932de5407ce37785f9e019eaf94b",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "af9ce819-5539-4b88-a980-95faec295be6"
+    "uw_uuid": "af9ce819-5539-4b88-a980-95faec295be6",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-la-vie-en-rose",
@@ -269,7 +299,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/c2d9933e66586f9b869541f0a147d32a",
     "uw_uuid": "00fea2ee-2a1b-4585-bcb4-f074fdab9ef4",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 192
   },
   {
     "id": "ariana-for-real",
@@ -287,7 +319,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/b262ed4ccd73b74d7d3d20c491cbd558",
     "uw_uuid": "5f8d70e3-756f-4dd9-9e70-89cb7faf1bf0",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-oh-darling",
@@ -305,7 +339,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/eff1ee148d250c047062ad11528fc1c7",
     "uw_uuid": "260bc1cd-180e-49b2-b2d1-585570730e24",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 260
   },
   {
     "id": "ariana-let-it-rain",
@@ -323,7 +359,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/bbb1a90e66c2827a261853399a24a5a3",
     "uw_uuid": "84be42a8-0f0b-420f-929f-a0bc9ac94e27",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-human",
@@ -341,7 +379,9 @@
     "era": "yours truly",
     "streamURL": "https://api.pillows.su/api/download/345748a22081aa0015b9f5fb4bb5bff7",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "dc3bf9ab-99ee-401d-9c7f-52f96360c991"
+    "uw_uuid": "dc3bf9ab-99ee-401d-9c7f-52f96360c991",
+    "sampleRate": 44100,
+    "bitrateKbps": 192
   },
   {
     "id": "ariana-in-the-moment",
@@ -359,7 +399,9 @@
     "era": "thank u, next",
     "streamURL": "https://api.pillows.su/api/download/6a84ff2b980ba861bde43836ac34672f",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "ecd4ba51-dbe4-42c5-a08c-2fa821fa8de6"
+    "uw_uuid": "ecd4ba51-dbe4-42c5-a08c-2fa821fa8de6",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-more",
@@ -378,7 +420,9 @@
     "codec": "aac",
     "source": "unreleased.world/pillows",
     "uw_uuid": "62166967-6598-47bd-a24c-8f320a157ccb",
-    "features": "BIA"
+    "features": "BIA",
+    "sampleRate": 44100,
+    "bitrateKbps": 265
   },
   {
     "id": "ariana-treadmill",
@@ -396,7 +440,9 @@
     "streamURL": "https://api.pillows.su/api/download/436b88e9b152f018859444552c2412df",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "7709233f-2da8-4417-b09e-10db7a44b6d7"
+    "uw_uuid": "7709233f-2da8-4417-b09e-10db7a44b6d7",
+    "sampleRate": 44100,
+    "bitrateKbps": 329
   },
   {
     "id": "ariana-cocoon",
@@ -414,7 +460,9 @@
     "streamURL": "https://api.pillows.su/api/download/b2aa300413ca9bef9a3d44eb14dc958b",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "a6ac402b-3473-467c-883f-9c72fc50d21b"
+    "uw_uuid": "a6ac402b-3473-467c-883f-9c72fc50d21b",
+    "sampleRate": 44100,
+    "bitrateKbps": 332
   },
   {
     "id": "ariana-on-top-of-everything",
@@ -432,7 +480,9 @@
     "streamURL": "https://api.pillows.su/api/download/c1a7d76062dff6a99728f529eb5a3ae1",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "89494e75-df9e-4229-b4ba-40891439543c"
+    "uw_uuid": "89494e75-df9e-4229-b4ba-40891439543c",
+    "sampleRate": 44100,
+    "bitrateKbps": 261
   },
   {
     "id": "ariana-its-you",
@@ -450,7 +500,9 @@
     "streamURL": "https://api.pillows.su/api/download/315665ef7d4193219ee3ba9a4be7bd43",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "a5c7f917-a81c-44e8-8d04-5445a4c4e420"
+    "uw_uuid": "a5c7f917-a81c-44e8-8d04-5445a4c4e420",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-baby-loves",
@@ -468,7 +520,9 @@
     "streamURL": "https://api.pillows.su/api/download/dd6c847bbc68ffa339bb4a378a9d8ec7",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "66d0dad9-f791-41d3-953f-ce8332e92978"
+    "uw_uuid": "66d0dad9-f791-41d3-953f-ce8332e92978",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-on-and-on",
@@ -486,7 +540,9 @@
     "streamURL": "https://api.pillows.su/api/download/31ad8552cb03904e877756ea0ac36202",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "14fa38cb-cc4b-42ac-8ab0-3eac0889f6a6"
+    "uw_uuid": "14fa38cb-cc4b-42ac-8ab0-3eac0889f6a6",
+    "sampleRate": 44100,
+    "bitrateKbps": 256
   },
   {
     "id": "ariana-all-that",
@@ -497,14 +553,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V3",
     "era": "dangerous woman",
     "streamURL": "https://api.pillows.su/api/download/c38ab768deb490379fd9628ae24ab22b",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "940e6ff2-236c-48f3-aa56-89523d067a0a"
+    "uw_uuid": "940e6ff2-236c-48f3-aa56-89523d067a0a",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-six-thirty",
@@ -522,7 +581,9 @@
     "streamURL": "https://api.pillows.su/api/download/6060e855548bb9af85871f63596b514a",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "88255ebd-2c0e-4693-a231-30cc2522cc17"
+    "uw_uuid": "88255ebd-2c0e-4693-a231-30cc2522cc17",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-complicated",
@@ -540,7 +601,9 @@
     "streamURL": "https://api.pillows.su/api/download/41ba0afd06f262542b1c0c18bdc6667b",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "2f46e0c2-2af8-4bdb-8fc6-b1ef7aac3698"
+    "uw_uuid": "2f46e0c2-2af8-4bdb-8fc6-b1ef7aac3698",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-nasty",
@@ -559,7 +622,9 @@
     "codec": "mp3",
     "source": "unreleased.world/pillows",
     "uw_uuid": "f2bc3c3b-c95c-4082-ad87-de43c9a9f3e9",
-    "features": "Lil Wayne"
+    "features": "Lil Wayne",
+    "sampleRate": 44100,
+    "bitrateKbps": 256
   },
   {
     "id": "ariana-not-ok",
@@ -577,7 +642,9 @@
     "streamURL": "https://api.pillows.su/api/download/1175e4f971011f2e72c0883954279b88",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "6c5ea0e9-a2a2-4e87-a0c9-950c58655c74"
+    "uw_uuid": "6c5ea0e9-a2a2-4e87-a0c9-950c58655c74",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-still-on-ur-mind",
@@ -595,7 +662,9 @@
     "streamURL": "https://api.pillows.su/api/download/3ba72c4222076ac12023b46831f3f592",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "f8b9c22f-c0a9-4a8a-a1b4-d97c34624983"
+    "uw_uuid": "f8b9c22f-c0a9-4a8a-a1b4-d97c34624983",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-aint-about-what-you-got",
@@ -613,7 +682,10 @@
     "streamURL": "https://api.pillows.su/api/download/dd34579593f941c3b716774541453d01",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "ac9dba4b-b00a-4fbf-b62f-98ef2c5f86c7"
+    "uw_uuid": "ac9dba4b-b00a-4fbf-b62f-98ef2c5f86c7",
+    "sampleRate": 44100,
+    "bitrateKbps": 1411,
+    "bitDepth": 16
   },
   {
     "id": "ariana-no-free-promo",
@@ -631,7 +703,10 @@
     "streamURL": "https://api.pillows.su/api/download/8c84c424ee6b9dce174d7da183674d81",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "17858ba0-bf87-420c-9bcb-d1659afab304"
+    "uw_uuid": "17858ba0-bf87-420c-9bcb-d1659afab304",
+    "sampleRate": 44100,
+    "bitrateKbps": 1411,
+    "bitDepth": 16
   },
   {
     "id": "ariana-ice-cream",
@@ -642,14 +717,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V3",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/a3f92f453694ffd380018403bae0f76f",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "1c743bf8-cf11-4291-9efe-be24d4bfcefd"
+    "uw_uuid": "1c743bf8-cf11-4291-9efe-be24d4bfcefd",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-monster",
@@ -660,14 +738,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "full",
     "era": "dangerous woman",
     "streamURL": "https://api.pillows.su/api/download/90d1130de6e90cbbe3b62eac3ddb941b",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "1f0ac76e-d11e-4310-9a85-d6d5024baac4"
+    "uw_uuid": "1f0ac76e-d11e-4310-9a85-d6d5024baac4",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-outgrown",
@@ -678,14 +759,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "full",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/053c446e48136a830c6449e827ebe34c",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "54b4cdaa-7e93-454f-915d-48b5592b0cc4"
+    "uw_uuid": "54b4cdaa-7e93-454f-915d-48b5592b0cc4",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-test-drive",
@@ -696,14 +780,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/453995e6708e0535dca25a7e2ec91590",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "56a44928-1d93-4ed9-b8b3-73e0ffad2388"
+    "uw_uuid": "56a44928-1d93-4ed9-b8b3-73e0ffad2388",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-sweet-dreams",
@@ -714,14 +801,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "full",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/c210a2780f78b025377216a8573be803",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "bbf5f1f0-8fb3-4b64-8674-8e8e3f9c6019"
+    "uw_uuid": "bbf5f1f0-8fb3-4b64-8674-8e8e3f9c6019",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-girl-is-mine",
@@ -732,7 +822,7 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V6",
     "era": "positions",
@@ -740,7 +830,10 @@
     "codec": "wav",
     "source": "unreleased.world/pillows",
     "uw_uuid": "bde1f9bf-08ef-436c-bfa0-9a46d70a7c59",
-    "features": "NJOMZA"
+    "features": "NJOMZA",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-forever-boy",
@@ -751,14 +844,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V4",
     "era": "dangerous woman",
     "streamURL": "https://api.pillows.su/api/download/0acf843d8ade4ac885d1800ef8921404",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "cc6f2682-c84b-4383-9a96-9062b705b69d"
+    "uw_uuid": "cc6f2682-c84b-4383-9a96-9062b705b69d",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-got-her-own",
@@ -769,7 +865,7 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V4",
     "era": "dangerous woman",
@@ -777,7 +873,10 @@
     "codec": "wav",
     "source": "unreleased.world/pillows",
     "uw_uuid": "dd5ad319-b711-4fca-830c-56d63a48970e",
-    "features": "Victoria Mon\u00e9t"
+    "features": "Victoria Mon\u00e9t",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-met-him-last-night",
@@ -788,14 +887,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/5694a95a8cacd56c50b93a7f749a9eb6",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "ed81ef9d-f12a-44aa-8783-ddfe1b868207"
+    "uw_uuid": "ed81ef9d-f12a-44aa-8783-ddfe1b868207",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-confused",
@@ -806,14 +908,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V5",
     "era": "thank u, next",
     "streamURL": "https://api.pillows.su/api/download/e21de2747f6bd70c5640d823472c4e21",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "2230a015-5f79-45c2-9bd9-58018ba1c19a"
+    "uw_uuid": "2230a015-5f79-45c2-9bd9-58018ba1c19a",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-could-be-us",
@@ -824,14 +929,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS Hi-Res",
     "authenticity": "real",
     "version": "V3",
     "era": "thank u, next",
     "streamURL": "https://api.pillows.su/api/download/af23521ca045483455364b9dcc80183d",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "4138e855-6959-43b2-9bdd-8c63728eb346"
+    "uw_uuid": "4138e855-6959-43b2-9bdd-8c63728eb346",
+    "sampleRate": 44100,
+    "bitrateKbps": 2822,
+    "bitDepth": 32
   },
   {
     "id": "ariana-young-love",
@@ -849,7 +957,10 @@
     "streamURL": "https://api.pillows.su/api/download/52aafb2784d438d81effd36989de8c43",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "b5b84016-aa39-48a5-9d6f-f028043eff5e"
+    "uw_uuid": "b5b84016-aa39-48a5-9d6f-f028043eff5e",
+    "sampleRate": 44100,
+    "bitrateKbps": 1411,
+    "bitDepth": 16
   },
   {
     "id": "ariana-hi",
@@ -867,7 +978,10 @@
     "streamURL": "https://api.pillows.su/api/download/a094fb6fead7dd6263712d1f9570ddf9",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "113c724e-a2e9-4bb7-bfa8-d9fa88996cd4"
+    "uw_uuid": "113c724e-a2e9-4bb7-bfa8-d9fa88996cd4",
+    "sampleRate": 44100,
+    "bitrateKbps": 1411,
+    "bitDepth": 16
   },
   {
     "id": "ariana-bowzer",
@@ -885,7 +999,9 @@
     "streamURL": "https://api.pillows.su/api/download/88429e048c0117d0f0d5fe5ff34b3c03",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "837378b1-986b-482d-9616-32482d950c5a"
+    "uw_uuid": "837378b1-986b-482d-9616-32482d950c5a",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-dx7",
@@ -903,7 +1019,9 @@
     "streamURL": "https://api.pillows.su/api/download/7c6c9a61f9868c30a8d4b2e3050bae9e",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "6bae0f46-e0f8-4016-b863-e746e01bd774"
+    "uw_uuid": "6bae0f46-e0f8-4016-b863-e746e01bd774",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-man-of-steel",
@@ -921,7 +1039,9 @@
     "streamURL": "https://api.pillows.su/api/download/c79043f73967e415ef1a77350e75fbf2",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "964b7d6d-302d-43aa-bdfa-79bc68487e90"
+    "uw_uuid": "964b7d6d-302d-43aa-bdfa-79bc68487e90",
+    "sampleRate": 44100,
+    "bitrateKbps": 323
   },
   {
     "id": "ariana-ever-been",
@@ -939,7 +1059,9 @@
     "streamURL": "https://api.pillows.su/api/download/d2d752fbdc676e31aa5b9e96bdcab2f3",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "9a1a8e12-6cf1-45b5-a717-e02e38692bdc"
+    "uw_uuid": "9a1a8e12-6cf1-45b5-a717-e02e38692bdc",
+    "sampleRate": 44100,
+    "bitrateKbps": 270
   },
   {
     "id": "ariana-100",
@@ -957,7 +1079,9 @@
     "streamURL": "https://api.pillows.su/api/download/f838b9147214678cd3d9f253eb0f9d1c",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "e67c93be-215e-48bb-9227-cb7dd2b1e139"
+    "uw_uuid": "e67c93be-215e-48bb-9227-cb7dd2b1e139",
+    "sampleRate": 44100,
+    "bitrateKbps": 259
   },
   {
     "id": "ariana-motivation",
@@ -975,7 +1099,9 @@
     "streamURL": "https://api.pillows.su/api/download/fd9d04ae141c6fe746bbb4e32f6eb594",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "ad337863-8b37-4e7f-8d48-2a60e9375e71"
+    "uw_uuid": "ad337863-8b37-4e7f-8d48-2a60e9375e71",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-keep-it-cool",
@@ -993,7 +1119,9 @@
     "streamURL": "https://api.pillows.su/api/download/ba252b0472eba7c8aa26129da1ae9651",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "dc654d91-ac82-43c3-95ce-7c1e7c72f48a"
+    "uw_uuid": "dc654d91-ac82-43c3-95ce-7c1e7c72f48a",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-incline",
@@ -1011,7 +1139,9 @@
     "streamURL": "https://api.pillows.su/api/download/3112ba32d55db6c4ca1c5d597b25a9c3",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "e22f3633-30ff-4360-b20c-f5e6173f4fee"
+    "uw_uuid": "e22f3633-30ff-4360-b20c-f5e6173f4fee",
+    "sampleRate": 44100,
+    "bitrateKbps": 259
   },
   {
     "id": "ariana-soul-idea",
@@ -1029,7 +1159,9 @@
     "streamURL": "https://api.pillows.su/api/download/a7256c5ac2166757d8b97cdefb182d64",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "cb10ba87-0bea-4891-9319-ef2e651c1726"
+    "uw_uuid": "cb10ba87-0bea-4891-9319-ef2e651c1726",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-brittle",
@@ -1047,7 +1179,9 @@
     "streamURL": "https://api.pillows.su/api/download/fe5c0fcf1f9005827cdd186a43fe09a3",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "7eb69ac3-1f2d-4ac3-9816-0536f4c4b7d0"
+    "uw_uuid": "7eb69ac3-1f2d-4ac3-9816-0536f4c4b7d0",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-he-had-it-comin",
@@ -1065,7 +1199,9 @@
     "streamURL": "https://api.pillows.su/api/download/d4749f0be529ccc3f5f26be1c639eca5",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "ef52ca6f-db4f-472e-bb25-501a470095f7"
+    "uw_uuid": "ef52ca6f-db4f-472e-bb25-501a470095f7",
+    "sampleRate": 44100,
+    "bitrateKbps": 192
   },
   {
     "id": "ariana-sex",
@@ -1076,14 +1212,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V3",
     "era": "sweetener",
     "streamURL": "https://api.pillows.su/api/download/7d9f2042beb9ef4f8e9260c265417990",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "9b5e28a1-d3e4-448b-8f6e-5042d0aeb3ab"
+    "uw_uuid": "9b5e28a1-d3e4-448b-8f6e-5042d0aeb3ab",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-wifee",
@@ -1094,14 +1233,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V3",
     "era": "sweetener",
     "streamURL": "https://api.pillows.su/api/download/37b957f40eb7124eba609bac2bc2de5a",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "010b41f3-3b57-44df-ba88-37d088b8b70c"
+    "uw_uuid": "010b41f3-3b57-44df-ba88-37d088b8b70c",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-communicate",
@@ -1112,14 +1254,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V3",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/fec8c011235f0e6ebf7517da05bd016a",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "457e4192-673b-4b6f-b412-92f9825cbfa8"
+    "uw_uuid": "457e4192-673b-4b6f-b412-92f9825cbfa8",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-home",
@@ -1130,14 +1275,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/1691840305c59aae9c648c6e40a4c342",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "baf0e05b-216e-4256-9ba4-00a8d879b353"
+    "uw_uuid": "baf0e05b-216e-4256-9ba4-00a8d879b353",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-tennis-ball",
@@ -1148,14 +1296,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "full",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/da0ea4eaa9d0cca4959d97a66f0a0b4d",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "9297ef7b-d7dc-4be1-b76e-e08f35d9ef7a"
+    "uw_uuid": "9297ef7b-d7dc-4be1-b76e-e08f35d9ef7a",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-90s-idea-number-three",
@@ -1166,14 +1317,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/88/88/2e8888ad-a0cf-eece-70a7-1ff81377a3ab/24UMGIM00198.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/88/88/2e8888ad-a0cf-eece-70a7-1ff81377a3ab/24UMGIM00198.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "eternal sunshine",
     "streamURL": "https://api.pillows.su/api/download/af421aa94aaa54f758fc3e4919c18a32",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "02297f68-051a-4c51-92c3-592c97ebc50c"
+    "uw_uuid": "02297f68-051a-4c51-92c3-592c97ebc50c",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-hate-that-you-made-me-love-you",
@@ -1184,14 +1338,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V4",
     "era": "sweetener",
     "streamURL": "https://api.pillows.su/api/download/a58cdf5fa2695c9612404ed866b26096",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "689ea360-1d9f-4a81-95d9-b2550829c14e"
+    "uw_uuid": "689ea360-1d9f-4a81-95d9-b2550829c14e",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-youre-my-only-shawty",
@@ -1210,7 +1367,9 @@
     "codec": "aac",
     "source": "unreleased.world/pillows",
     "uw_uuid": "c413b1fc-5265-4761-8998-b20a3614e70b",
-    "features": "Lyaz"
+    "features": "Lyaz",
+    "sampleRate": 44100,
+    "bitrateKbps": 260
   },
   {
     "id": "ariana-anti-shit",
@@ -1221,14 +1380,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/6428e6f29feaec0e3e7635ad206dc30d",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "df5a5a6a-f3fa-41a6-8e2a-0a76c7b9c84d"
+    "uw_uuid": "df5a5a6a-f3fa-41a6-8e2a-0a76c7b9c84d",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-pink-rose",
@@ -1239,14 +1401,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS Hi-Res",
     "authenticity": "real",
     "version": "full",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/429dc175518464ef939f938b6727de8e",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "03c6c248-b10e-48a6-a8b1-5c56013bdda6"
+    "uw_uuid": "03c6c248-b10e-48a6-a8b1-5c56013bdda6",
+    "sampleRate": 44100,
+    "bitrateKbps": 2822,
+    "bitDepth": 32
   },
   {
     "id": "ariana-wst-side-shawty",
@@ -1257,14 +1422,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V3",
     "era": "positions",
     "streamURL": "https://api.pillows.su/api/download/309554ad614f4fcf6cf517e73754ff0c",
     "codec": "wav",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "c6a24b60-75fa-41ee-9ae0-a9f762545fb5"
+    "uw_uuid": "c6a24b60-75fa-41ee-9ae0-a9f762545fb5",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-daydream-on-occasion",
@@ -1282,7 +1450,9 @@
     "streamURL": "https://api.pillows.su/api/download/7e5a31f9233afa5d56857f4ca183a8ad",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "7cec3d67-19fd-4e86-b3f9-c03800038a79"
+    "uw_uuid": "7cec3d67-19fd-4e86-b3f9-c03800038a79",
+    "sampleRate": 44100,
+    "bitrateKbps": 329
   },
   {
     "id": "ariana-rush-delivery",
@@ -1300,7 +1470,9 @@
     "streamURL": "https://api.pillows.su/api/download/03197f3157d820fb13adf94d88c78192",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "30a34811-a571-44da-882a-245a18e67750"
+    "uw_uuid": "30a34811-a571-44da-882a-245a18e67750",
+    "sampleRate": 44100,
+    "bitrateKbps": 160
   },
   {
     "id": "ariana-babymaking",
@@ -1318,7 +1490,9 @@
     "streamURL": "https://api.pillows.su/api/download/50b3dcabded8a6867477dafcd685f261",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "219219a2-27ae-4765-a3f3-1d7842b24743"
+    "uw_uuid": "219219a2-27ae-4765-a3f3-1d7842b24743",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-people-pleaser",
@@ -1336,7 +1510,9 @@
     "streamURL": "https://api.pillows.su/api/download/5112d605675f940cce2dd3808ea8e9af",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "257f02d7-91fb-4729-9447-825f7e2ea412"
+    "uw_uuid": "257f02d7-91fb-4729-9447-825f7e2ea412",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-wanna-see-something-cool",
@@ -1354,7 +1530,9 @@
     "streamURL": "https://api.pillows.su/api/download/f6dd98aae85034f809610eaf2510c2ea",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "9a8345cd-f806-4622-be0c-926589632aa6"
+    "uw_uuid": "9a8345cd-f806-4622-be0c-926589632aa6",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-made-of-these",
@@ -1372,7 +1550,9 @@
     "streamURL": "https://api.pillows.su/api/download/7f112be10e9be8b12d18c82dfd5c2b55",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "dc7e9190-61c6-47c9-8478-304d1b44ea61"
+    "uw_uuid": "dc7e9190-61c6-47c9-8478-304d1b44ea61",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-thrasher",
@@ -1390,7 +1570,9 @@
     "streamURL": "https://api.pillows.su/api/download/db30baa30a143a8ee3bd66a67ab5b8d2",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "588109fa-2b1d-4945-bcbe-fd01d8cd0c19"
+    "uw_uuid": "588109fa-2b1d-4945-bcbe-fd01d8cd0c19",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-pretty-girls-like-trap-music",
@@ -1408,7 +1590,9 @@
     "streamURL": "https://api.pillows.su/api/download/75e9403796afc4d3f3e68d8aaa07bbbc",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "27b72ead-0588-48ed-87f3-d05f1bab6af3"
+    "uw_uuid": "27b72ead-0588-48ed-87f3-d05f1bab6af3",
+    "sampleRate": 44100,
+    "bitrateKbps": 259
   },
   {
     "id": "ariana-i-dont-want-to-be-alone-for-christmas",
@@ -1426,7 +1610,9 @@
     "streamURL": "https://api.pillows.su/api/download/1126df63ebf2dc7080dacdfb697a4f11",
     "codec": "aac",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "16b59f5f-3201-4de8-8b66-876569330460"
+    "uw_uuid": "16b59f5f-3201-4de8-8b66-876569330460",
+    "sampleRate": 44100,
+    "bitrateKbps": 327
   },
   {
     "id": "ariana-jason-on-occasion",
@@ -1444,7 +1630,9 @@
     "streamURL": "https://api.pillows.su/api/download/48dc93c83b75a393647f41b3d4fe2fdb",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "99dd711c-e7b7-49a3-b89c-19fbc89098bf"
+    "uw_uuid": "99dd711c-e7b7-49a3-b89c-19fbc89098bf",
+    "sampleRate": 44100,
+    "bitrateKbps": 256
   },
   {
     "id": "ariana-i-love-me",
@@ -1462,7 +1650,9 @@
     "streamURL": "https://api.pillows.su/api/download/b15dd9e30bfc0c38b89dc43f629bab33",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "10297914-a54f-4b7e-8675-d8fd99f5d658"
+    "uw_uuid": "10297914-a54f-4b7e-8675-d8fd99f5d658",
+    "sampleRate": 44100,
+    "bitrateKbps": 214
   },
   {
     "id": "ariana-95-million",
@@ -1480,7 +1670,9 @@
     "streamURL": "https://api.pillows.su/api/download/1477ec51b0eb15030d8318f8d48b6af8",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "0a4ee9f3-ead8-4903-b3fe-a250350bad71"
+    "uw_uuid": "0a4ee9f3-ead8-4903-b3fe-a250350bad71",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-what-would-you",
@@ -1498,7 +1690,9 @@
     "streamURL": "https://api.pillows.su/api/download/186d9ffe3ec6f1ceb6eef6a8da23714c",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "9adf04db-d665-41ea-8daa-9bb824011ab7"
+    "uw_uuid": "9adf04db-d665-41ea-8daa-9bb824011ab7",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-something-different",
@@ -1516,7 +1710,9 @@
     "streamURL": "https://api.pillows.su/api/download/788b44b72cd29288dfd763401ec9f357",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "51e01183-6355-412a-871c-e9f48c1060e6"
+    "uw_uuid": "51e01183-6355-412a-871c-e9f48c1060e6",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-oranges",
@@ -1534,7 +1730,9 @@
     "streamURL": "https://api.pillows.su/api/download/031453e51c9157cb7f501739a5d0ef7e",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "1824e94a-5d4a-45f0-8829-ced2ce724d4f"
+    "uw_uuid": "1824e94a-5d4a-45f0-8829-ced2ce724d4f",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-jedi-mind",
@@ -1552,7 +1750,9 @@
     "streamURL": "https://api.pillows.su/api/download/65c26c09c9e3d414cf935fbaac7168e3",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "030dc43e-85d5-4c90-a714-f352e6179464"
+    "uw_uuid": "030dc43e-85d5-4c90-a714-f352e6179464",
+    "sampleRate": 44100,
+    "bitrateKbps": 128
   },
   {
     "id": "ariana-international-friendship-day",
@@ -1570,7 +1770,9 @@
     "streamURL": "https://api.pillows.su/api/download/f36e4d96d5064aa2361b4d4b79146ca6",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "763fcd9f-e0c5-42e3-9623-60974c4fb3a8"
+    "uw_uuid": "763fcd9f-e0c5-42e3-9623-60974c4fb3a8",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-groovy-baby",
@@ -1588,7 +1790,9 @@
     "streamURL": "https://api.pillows.su/api/download/8183c4a80062ebed5d6493f258d1ab5c",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "c5d2f629-99d9-4f18-a3b6-cef77720daf1"
+    "uw_uuid": "c5d2f629-99d9-4f18-a3b6-cef77720daf1",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-lets-stay",
@@ -1606,7 +1810,9 @@
     "streamURL": "https://api.pillows.su/api/download/c5139534b76a8ac88cc8d2b8fa2f626e",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "53ed228a-7dae-4842-bfbe-62ccf05ef0fd"
+    "uw_uuid": "53ed228a-7dae-4842-bfbe-62ccf05ef0fd",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-i-like-your-part",
@@ -1624,7 +1830,9 @@
     "streamURL": "https://api.pillows.su/api/download/d4b093a7c19a2de6ed12415cfceb1b4d",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "05700c15-0208-4cd3-812c-ab67f314d31b"
+    "uw_uuid": "05700c15-0208-4cd3-812c-ab67f314d31b",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-do-dat",
@@ -1642,7 +1850,9 @@
     "streamURL": "https://api.pillows.su/api/download/0e34310006962facbea699d35ba3bd31",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "2fdeae77-9808-44ea-8b35-7fb115f53609"
+    "uw_uuid": "2fdeae77-9808-44ea-8b35-7fb115f53609",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-dr-nick",
@@ -1660,7 +1870,9 @@
     "streamURL": "https://api.pillows.su/api/download/c7f6d28ed86806c2636e46b3944bf22c",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "5be5649f-6590-4960-999c-b9cb9cf9dd5b"
+    "uw_uuid": "5be5649f-6590-4960-999c-b9cb9cf9dd5b",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-tommy-p",
@@ -1678,7 +1890,9 @@
     "streamURL": "https://api.pillows.su/api/download/b00c54299f925311310b1ca8a4183cab",
     "codec": "mp3",
     "source": "unreleased.world/pillows",
-    "uw_uuid": "1e6e1096-a2df-4ee4-99c8-94eedbbb851e"
+    "uw_uuid": "1e6e1096-a2df-4ee4-99c8-94eedbbb851e",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-bad-for-you",
@@ -1696,7 +1910,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/20ba08d82a737b96ca02784c568bd848",
     "uw_uuid": "c2334983-70bd-48ae-a5ae-c1308175e098",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-merry-christmas-here-i-am",
@@ -1707,14 +1923,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/3f/e6/f73fe688-8f4a-3d7b-1394-9e1997f27b99/15UMGIM78630.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/3f/e6/f73fe688-8f4a-3d7b-1394-9e1997f27b99/15UMGIM78630.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "christmas & chill",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/2fc634d5a878b3a97f7aca615ec6f244",
     "uw_uuid": "3624d242-dda9-42c0-808b-bba54f133e5c",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-not-just-on-christmas",
@@ -1732,7 +1951,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/9b163357f5f44fb9a8721400d3262943",
     "uw_uuid": "dfb2fb5f-6c6f-4514-8c2f-c702f0fff674",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-welcome-to-christmas",
@@ -1750,7 +1971,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/6b54ac8a11cf288f6e692ca76c33219f",
     "uw_uuid": "f71da3f4-8238-40d5-9469-1f5d51290d91",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-winter-things",
@@ -1768,7 +1991,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/1fa9609799a578b9fd50fbd540e2e0d2",
     "uw_uuid": "85329256-8ad2-4a4f-bb73-98e92f9b40f0",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-chestnuts",
@@ -1787,7 +2012,9 @@
     "streamURL": "https://api.pillows.su/api/download/c1355e751bb1baa6973da3ba7f6798de",
     "uw_uuid": "2af0437f-4621-4e07-b526-841d57d539ad",
     "source": "unreleased.world/pillows",
-    "features": "Liz Gillies"
+    "features": "Liz Gillies",
+    "sampleRate": 44100,
+    "bitrateKbps": 122
   },
   {
     "id": "ariana-have-yourself-a-merry-little-christmas",
@@ -1798,14 +2025,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/a9/f4/8da9f441-0ed7-feb8-248a-60305bae6ee9/13UAEIM36173.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/a9/f4/8da9f441-0ed7-feb8-248a-60305bae6ee9/13UAEIM36173.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "HIGH",
+    "audioQuality": "LOSSLESS Hi-Res",
     "authenticity": "real",
     "version": "full",
     "era": "christmas kisses",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/10f07ed3abb1c8dea7177dd767a2be24",
     "uw_uuid": "5b24cb79-4b32-480d-99bd-7662e019dcbc",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 1536,
+    "bitDepth": 16
   },
   {
     "id": "ariana-ambition",
@@ -1823,7 +2053,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/7c5c55521b73d8637069535d9d970c2b",
     "uw_uuid": "6f539840-33d7-4167-84b9-285d795ba942",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 128
   },
   {
     "id": "ariana-female",
@@ -1841,7 +2073,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/dff45e76513a02cba8ac0ba73d222892",
     "uw_uuid": "6d85e51b-6d8b-48a7-b815-f897d89c3e46",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 128
   },
   {
     "id": "ariana-forever-mine",
@@ -1852,14 +2086,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5d/63/125d6389-2205-c77c-702c-8128e9020bd6/16UMGIM12432.rgb.jpg/1200x1200bb.jpg",
     "format": "aiff",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "dangerous woman",
     "codec": "aiff",
     "streamURL": "https://api.pillows.su/api/download/1ece3c1a7ea4be2a055dbf67f418c4fd",
     "uw_uuid": "07ee6267-2ec6-4037-a26b-e205f82ac66e",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-forever-more",
@@ -1877,7 +2114,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/e05e0161c7c4a1fe3d78f208b09ab35f",
     "uw_uuid": "29990add-6dae-4014-97b6-c3e8eea4461c",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-hourglass",
@@ -1895,7 +2134,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/a31dfc1cf2c1783d0bc8d1e4678d0bed",
     "uw_uuid": "b82a0494-9a6a-41ac-b1c8-083650bd0547",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 160
   },
   {
     "id": "ariana-rollercoaster",
@@ -1913,7 +2154,9 @@
     "codec": "aac",
     "streamURL": "https://api.pillows.su/api/download/727e4f1eb2fa183ad02e7632c3349077",
     "uw_uuid": "c75297c4-8830-41af-9526-59cca10e3fe7",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 257
   },
   {
     "id": "ariana-stick-around",
@@ -1932,7 +2175,9 @@
     "codec": "aac",
     "streamURL": "https://api.pillows.su/api/download/5df8a9a3b5bcfcdf00d66315cfa03370",
     "uw_uuid": "8a5f1579-41e6-4b14-bdb5-6c7d8257cb93",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 326
   },
   {
     "id": "ariana-eternally",
@@ -1950,7 +2195,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/98ed4d56f103b7c2a3028cc2b9584cba",
     "uw_uuid": "28dbcfc7-e5c8-4383-9251-0a1cffe7d68e",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-gloss",
@@ -1968,7 +2215,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/2f27d3c3c4c49f9fa2bd7d30d9b74f2d",
     "uw_uuid": "f03ff649-f8e4-4a0b-9108-e44be288fb51",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-rainbow",
@@ -1986,7 +2235,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/7a28b21a9a94b6cf56c340b096a466ff",
     "uw_uuid": "1ac0d11d-b55f-4f06-b112-889e4b315534",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 152
   },
   {
     "id": "ariana-we-belong-together",
@@ -2004,7 +2255,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/c1f22ce39e5994fbbdd153715ebbae70",
     "uw_uuid": "94504871-dd92-41be-9b20-a1be503dc176",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-you-got-it",
@@ -2023,7 +2276,9 @@
     "streamURL": "https://api.pillows.su/api/download/747814cbe6d741acc6d7459a1c19d43d",
     "uw_uuid": "2abbbd29-54b5-4a35-b371-73686c7b51b3",
     "source": "unreleased.world/pillows",
-    "features": "KaMillion"
+    "features": "KaMillion",
+    "sampleRate": 44100,
+    "bitrateKbps": 192
   },
   {
     "id": "ariana-petal",
@@ -2041,7 +2296,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/37d5bf6737a4ed8a114963019384058a",
     "uw_uuid": "775826b7-f9e5-4055-8829-68ee790f1ba6",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-brandy-melville",
@@ -2052,14 +2309,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "snippet",
     "era": "positions",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/9f909ba9710574df04bf88090e0bfb88",
     "uw_uuid": "0e125c81-4e28-4d26-bcbc-bb63a1ecc2bc",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-dan-e-elf-man",
@@ -2077,7 +2337,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/4332be608e25fe7ded5d4c08032d9d8a",
     "uw_uuid": "f91945ec-76e4-4f3e-a7d0-55c2bb327702",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-everything-i-do",
@@ -2088,14 +2350,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "positions",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/a97fb5dc77034c0baeed14880c539b87",
     "uw_uuid": "3fbbdd36-acb7-465e-badd-f171998f01a2",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-fresh-white-tee",
@@ -2113,7 +2378,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/79b84364a503decfda8fe8a4867bf866",
     "uw_uuid": "8ffe6b3e-ea54-4804-89a8-70e063f98029",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-fuck-around-with-the-fuck-around",
@@ -2124,14 +2391,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "positions",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/cf88f62974571105021d15fa5bd60779",
     "uw_uuid": "82856530-988f-4a8d-a489-719d24a6cabd",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-garden",
@@ -2149,7 +2419,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/992a673c0de41afd64ca90c38533dd2c",
     "uw_uuid": "f1fa6b0e-4657-446e-ad85-202a78419df2",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-handy-man",
@@ -2167,7 +2439,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/02a9a27da52ab4acb8dc3829ae939bc9",
     "uw_uuid": "27fb5647-af12-433c-a9f1-d905f5b21915",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-idea-2",
@@ -2185,7 +2459,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/eddd631b6f57df20f8b3cdd702f9aeff",
     "uw_uuid": "458e4e66-714c-4029-b0c2-cca9f7ec3b84",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-introezy",
@@ -2203,7 +2479,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/f9661d4a60ba280b69f6f2ac0b7be7cf",
     "uw_uuid": "665d8b21-82ef-4153-8210-8c3792eda1b7",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-its-a",
@@ -2221,7 +2499,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/dfec8a014b7ade782027d8a65d4dce1c",
     "uw_uuid": "d991a6d2-498b-420b-a87e-6963169580c4",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-lakortle",
@@ -2239,7 +2519,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/fd7c9dc637866e3dccfd90fc63aecb40",
     "uw_uuid": "c11f2827-39f4-4372-ba98-6ac63372bb28",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-lalala",
@@ -2250,14 +2532,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "snippet",
     "era": "positions",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/39297f48457d91469e48a9707681cf31",
     "uw_uuid": "f2503320-5439-476e-8622-60c8ab9a50c6",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-lani",
@@ -2268,7 +2553,7 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "full",
     "era": "positions",
@@ -2276,7 +2561,10 @@
     "streamURL": "https://api.pillows.su/api/download/c667db0cccf8dea3781afff114b68313",
     "uw_uuid": "df151ff1-c3a6-4c31-9e0d-ae0d5b63e508",
     "source": "unreleased.world/pillows",
-    "features": "Carmen Reece"
+    "features": "Carmen Reece",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-mane-thang",
@@ -2294,7 +2582,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/1f09ed6a4c61cba226febbc740669fec",
     "uw_uuid": "e4abf1a7-abd2-45df-8d30-761498be4705",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-my-fault",
@@ -2305,14 +2595,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "snippet",
     "era": "positions",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/2c67570e6ac86f33e4fe5cc82943d3f7",
     "uw_uuid": "68ff2013-8f9d-4212-96e1-2f979cf80e4c",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-neighborhood",
@@ -2330,7 +2623,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/e8a3c2b6f1d34b04c4fc2d9d182770a7",
     "uw_uuid": "3a9b75c7-5260-46e9-8e4b-e51b393e75a1",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-new-house-pop",
@@ -2348,7 +2643,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/41f59c15e2a590edc74a3c42cca63180",
     "uw_uuid": "7413711c-74d8-4e94-8151-5479c7d53c2e",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-not-today",
@@ -2366,7 +2663,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/6acb6a6524f616ff0830510729a72d69",
     "uw_uuid": "f65416ad-9507-4087-9666-d364c9249fa5",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-organic-ooooooo",
@@ -2384,7 +2683,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/1cac3c44852330f99d012e5713712828",
     "uw_uuid": "d2badd3e-60cd-437c-8b56-87515eeea0dc",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-pick-chords",
@@ -2402,7 +2703,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/8f935e72d30d9293a8f6a3f0161ab8c1",
     "uw_uuid": "75632372-1f2e-4a77-8f99-6ffa6af910b4",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-red-light",
@@ -2420,7 +2723,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/0a9fefa721fe818f0d9c6d88c1991b47",
     "uw_uuid": "f313e63c-4d1a-421b-b662-67b15efd49c7",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-shake-it",
@@ -2438,7 +2743,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/c1c39786488c2b13ad83ba87d2b1241c",
     "uw_uuid": "55d2e142-873e-4437-88aa-82a816d93577",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-the-wrong-one",
@@ -2456,7 +2763,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/6c5f97a66614e7aa15df46bc46edbcb7",
     "uw_uuid": "f08c20d9-f778-48c9-82e7-37b61189b6ca",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-trapstar-nima",
@@ -2467,7 +2776,7 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "positions",
@@ -2475,7 +2784,10 @@
     "streamURL": "https://api.pillows.su/api/download/e916813612173a203ebb236825df1956",
     "uw_uuid": "51117eb8-1e4a-49d1-9890-fc79d120607f",
     "source": "unreleased.world/pillows",
-    "features": "Popstar Nima"
+    "features": "Popstar Nima",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-wess",
@@ -2486,14 +2798,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "positions",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/30197617df1fc6da42efb70bf792afff",
     "uw_uuid": "60be570c-2379-4379-a504-c043b92aa65d",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 2116,
+    "bitDepth": 24
   },
   {
     "id": "ariana-end-up-with-you",
@@ -2511,7 +2826,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/5287fc942c8937af1caa1d26fe39933c",
     "uw_uuid": "42ace08c-1e66-4c6a-bd15-b3fc1d81a1db",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-i-dont-wanna-lie",
@@ -2529,7 +2846,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/1aa29bff201b03340e52e38b1a9a743b",
     "uw_uuid": "98a5d343-1dfb-4cd2-a652-b82ad717e58f",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-nobody",
@@ -2547,7 +2866,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/22aa984982717673e141ca61741cfa6f",
     "uw_uuid": "f092289e-95e4-4082-a141-5390cd28e6b4",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-ok-now",
@@ -2558,14 +2879,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V2",
     "era": "sweetener",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/25a168491909f995549f9c1e5d54425e",
     "uw_uuid": "f92cbaac-c2f6-4972-b108-719bf7af9180",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-sober",
@@ -2576,14 +2900,17 @@
     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "albumArtworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/53/76/705376dc-d0dc-6945-7fb2-415038e3aafa/18UMGIM36925.rgb.jpg/1200x1200bb.jpg",
     "format": "wav",
-    "audioQuality": "LOSSLESS",
+    "audioQuality": "LOSSLESS 24-bit",
     "authenticity": "real",
     "version": "V1",
     "era": "sweetener",
     "codec": "wav",
     "streamURL": "https://api.pillows.su/api/download/74bd2fe1c5ca3db04614a3a11bf45c2b",
     "uw_uuid": "8e053338-9f80-4bcb-83aa-014fb8cf50c2",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 48000,
+    "bitrateKbps": 2304,
+    "bitDepth": 24
   },
   {
     "id": "ariana-close-to-you",
@@ -2601,7 +2928,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/8d45c1a1592c6cead3f785d1789868fa",
     "uw_uuid": "b6fc7813-aa08-4b2b-b0c8-a8556cba51b5",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-dont-waste-my-time",
@@ -2619,7 +2948,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/24e98c3f45b1c5f66b4275f594820a72",
     "uw_uuid": "e35788a0-883f-456a-8450-a1cc52fd93dd",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-italliano",
@@ -2637,7 +2968,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/81d3c1ab031e0022d29681d472e180b9",
     "uw_uuid": "3226e66d-c884-4b8a-b19e-c59b6e3ad9cd",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-my-heart-belongs-to-daddy",
@@ -2655,7 +2988,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/63cb8089db4674210945c27ee095c311",
     "uw_uuid": "e1c9243a-83aa-477a-a5ea-842456df2d5c",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-dirty-love",
@@ -2673,7 +3008,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/f82452c446495e78ad1588512a0793a0",
     "uw_uuid": "a700ee65-d1f6-4c58-8d1c-e9304fe616be",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 128
   },
   {
     "id": "ariana-first-time",
@@ -2692,7 +3029,9 @@
     "streamURL": "https://api.pillows.su/api/download/6d523ae3d8c07089687886b4cbb46e40",
     "uw_uuid": "fb5780a7-3ebe-4fdf-937e-617204de4165",
     "source": "unreleased.world/pillows",
-    "features": "Greyson Chance"
+    "features": "Greyson Chance",
+    "sampleRate": 44100,
+    "bitrateKbps": 192
   },
   {
     "id": "ariana-reflection",
@@ -2710,7 +3049,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/cd85676224b1624c40bdcab239a1f437",
     "uw_uuid": "3b930326-c6a3-41d5-8b77-1b59ba83c006",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-saturday-love",
@@ -2728,7 +3069,9 @@
     "codec": "mp3",
     "streamURL": "https://api.pillows.su/api/download/2c83fa25b4d8cfe1337f2700ac85d856",
     "uw_uuid": "d0c00479-3bbf-42af-b383-12817d9f273c",
-    "source": "unreleased.world/pillows"
+    "source": "unreleased.world/pillows",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   },
   {
     "id": "ariana-take-care",
@@ -2747,6 +3090,8 @@
     "streamURL": "https://api.pillows.su/api/download/2c105344ec22c37da4f4bc6552ee879c",
     "uw_uuid": "e333e345-d890-435a-863f-94a18c8bbb55",
     "source": "unreleased.world/pillows",
-    "features": "Leon Thomas III"
+    "features": "Leon Thomas III",
+    "sampleRate": 44100,
+    "bitrateKbps": 320
   }
 ]

@@ -66,6 +66,12 @@ module.exports = async (req, res) => {
       codec: track.codec || track.format || "mp3",
       container: "none",
       manifest: "none",
+      // Verified specs (ffprobe, 2026-12-08): Laya reads these for its
+      // quality display ("24-bit · 48 kHz", "320 kbps") and comparisons.
+      // Undefined values are dropped by JSON.stringify.
+      sampleRate: track.sampleRate || undefined,
+      bitDepth: track.bitDepth || undefined,
+      bitrate: track.bitrateKbps || undefined,
     });
   } catch (e) {
     res.status(502).json({ error: `Could not load catalogue: ${e.message}` });

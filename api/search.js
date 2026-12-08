@@ -1,10 +1,20 @@
-// Vercel Serverless Function — Laya addon search (filtered).
-// GET /search?q=human  ->  { tracks: [...] } filtered by q.
-// The catalogue lives in tracks.json on the GitHub Pages site (single source
-// of truth); this function fetches it and caches it in memory for 5 minutes.
-// Laya sends GET {base}/search?q=<query> and shows exactly what comes back —
-// it does no filtering of its own — so filtering has to happen here.
-// Free Vercel Hobby plan: $0, no card, 1M function invocations/month.
+// Vercel Serverless Function — Laya addon search (filtered + ranked).
+// GET /search?q=human  ->  { tracks: [...] } filtered by q, best match first.
+//
+// Catalogue: tracks.json bundled with the deployment (vercel.json
+// includeFiles) so search never waits on GitHub Pages; falls back to
+// fetching it from Pages if the bundled copy is missing.
+//
+// Ranking: exact title > title starts with query > all words in title >
+// per-word matches (title > features > album > artist), with typo-tolerant
+// fuzzy matching (edit distance) so "fantasise" still finds Fantasize.
+// When Laya asks with quality=LOSSLESS, lossless tracks sort first.
+// Zero-result queries are tallied in Vercel KV (when configured) so the
+// misses endpoint can show what to add next — see api/misses.js.
+// Laya sends GET {base}/search?q=<query> and shows exactly what comes back.
+
+const fs = require("fs");
+const path = require("path");
 
 const TRACKS_URL =
   "https://versedguardian.github.io/laya-ariana-addon/tracks.json";
@@ -13,14 +23,100 @@ const CACHE_TTL_MS = 5 * 60 * 1000;
 let cachedTracks = null;
 let cachedAt = 0;
 
+function loadBundled() {
+  for (const p of [
+    path.join(__dirname, "..", "tracks.json"),
+    path.join(process.cwd(), "tracks.json"),
+  ]) {
+    try {
+      return JSON.parse(fs.readFileSync(p, "utf-8"));
+    } catch (_) {}
+  }
+  return null;
+}
+
 async function loadTracks() {
   const now = Date.now();
   if (cachedTracks && now - cachedAt < CACHE_TTL_MS) return cachedTracks;
-  const r = await fetch(TRACKS_URL);
-  if (!r.ok) throw new Error(`tracks.json fetch failed: ${r.status}`);
-  cachedTracks = await r.json();
+  cachedTracks = loadBundled();
+  if (!cachedTracks) {
+    const r = await fetch(TRACKS_URL);
+    if (!r.ok) throw new Error(`tracks.json fetch failed: ${r.status}`);
+    cachedTracks = await r.json();
+  }
   cachedAt = now;
   return cachedTracks;
+}
+
+// --- matching ---------------------------------------------------------------
+
+function norm(s) {
+  return (s || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function levenshtein(a, b) {
+  if (a === b) return 0;
+  const m = a.length, n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let prev = Array.from({ length: n + 1 }, (_, i) => i);
+  for (let i = 1; i <= m; i++) {
+    let cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(
+        prev[j] + 1,
+        cur[j - 1] + 1,
+        prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)
+      );
+    }
+    prev = cur;
+  }
+  return prev[n];
+}
+
+function scoreTrack(t, q, words) {
+  const title = norm(t.title);
+  const album = norm(t.album);
+  const artist = norm(t.artist);
+  const features = norm(t.features || "");
+  const id = norm(t.id);
+  if (title === q) return 1000;
+  if (title.startsWith(q)) return 500;
+  const titleWords = title.split(" ");
+  if (words.every((w) => title.includes(w))) return 300 + 10 * words.length;
+  let score = 0;
+  for (const w of words) {
+    if (title.includes(w)) score += 20;
+    else if (features.includes(w)) score += 10;
+    else if (album.includes(w)) score += 8;
+    else if (artist.includes(w)) score += 5;
+    else if (id.includes(w)) score += 5;
+    else {
+      // typo-tolerant: close to a word in the title?
+      const best = Math.min(...titleWords.map((tw) => levenshtein(w, tw)));
+      const allowed = Math.max(1, Math.floor(w.length / 4));
+      if (best <= allowed && w.length >= 4) score += 12;
+    }
+  }
+  return score;
+}
+
+// --- miss tally (Vercel KV via Upstash REST; no-op when not configured) -----
+
+async function recordMiss(q) {
+  const url = process.env.KV_REST_API_URL;
+  const token = process.env.KV_REST_API_TOKEN;
+  if (!url || !token) return;
+  try {
+    await fetch(`${url}/zincrby/misses/1/${encodeURIComponent(q)}`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}` },
+    });
+  } catch (_) {}
 }
 
 function publicTrack(t) {
@@ -44,15 +140,25 @@ function publicTrack(t) {
 module.exports = async (req, res) => {
   try {
     const tracks = await loadTracks();
-    const q = (req.query.q || "").trim().toLowerCase();
+    const rawQ = (req.query.q || "").trim();
+    const q = norm(rawQ);
     let out = tracks;
     if (q) {
-      out = tracks.filter((t) => {
-        const hay = [t.title, t.artist, t.album, t.id, t.features || ""]
-          .join(" ")
-          .toLowerCase();
-        return q.split(/\s+/).every((w) => hay.includes(w));
-      });
+      const words = q.split(" ");
+      const losslessFirst =
+        String(req.query.quality || "").toUpperCase() === "LOSSLESS";
+      out = tracks
+        .map((t, i) => ({
+          t,
+          i,
+          s:
+            scoreTrack(t, q, words) +
+            (losslessFirst && t.audioQuality === "LOSSLESS" ? 50 : 0),
+        }))
+        .filter((x) => x.s > 0)
+        .sort((a, b) => b.s - a.s || a.i - b.i)
+        .map((x) => x.t);
+      if (out.length === 0) await recordMiss(q);
     }
     res.setHeader("Content-Type", "application/json");
     res.setHeader("Cache-Control", "s-maxage=300");

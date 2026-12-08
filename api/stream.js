@@ -1,8 +1,13 @@
 // Vercel Serverless Function — Laya addon stream.
 // GET /stream/<id>  ->  { url, format, quality, audioQuality, codec, ... }
 // (rewritten from /stream/:id by vercel.json).
+// Catalogue: tracks.json bundled with the deployment (vercel.json
+// includeFiles); falls back to fetching it from GitHub Pages.
 // All tracks are permanent direct files (pillows.su), so this just looks the
-// track up in tracks.json and hands back its URL. No yt-dlp, no expiry.
+// track up and hands back its URL. No yt-dlp, no expiry.
+
+const fs = require("fs");
+const path = require("path");
 
 const TRACKS_URL =
   "https://versedguardian.github.io/laya-ariana-addon/tracks.json";
@@ -11,12 +16,27 @@ const CACHE_TTL_MS = 5 * 60 * 1000;
 let cachedTracks = null;
 let cachedAt = 0;
 
+function loadBundled() {
+  for (const p of [
+    path.join(__dirname, "..", "tracks.json"),
+    path.join(process.cwd(), "tracks.json"),
+  ]) {
+    try {
+      return JSON.parse(fs.readFileSync(p, "utf-8"));
+    } catch (_) {}
+  }
+  return null;
+}
+
 async function loadTracks() {
   const now = Date.now();
   if (cachedTracks && now - cachedAt < CACHE_TTL_MS) return cachedTracks;
-  const r = await fetch(TRACKS_URL);
-  if (!r.ok) throw new Error(`tracks.json fetch failed: ${r.status}`);
-  cachedTracks = await r.json();
+  cachedTracks = loadBundled();
+  if (!cachedTracks) {
+    const r = await fetch(TRACKS_URL);
+    if (!r.ok) throw new Error(`tracks.json fetch failed: ${r.status}`);
+    cachedTracks = await r.json();
+  }
   cachedAt = now;
   return cachedTracks;
 }

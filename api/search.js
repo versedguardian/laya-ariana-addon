@@ -170,7 +170,7 @@ module.exports = async (req, res) => {
     // catalogue is dealt across 8 chunk-addons (chunk c holds tracks c, c+8,
     // c+16, ... in file order). Laya interleaves chunk results round-robin,
     // which reassembles the full catalogue in era order. See api/manifest.js.
-    const chunk = parseInt(req.query.chunk, 10);
+    const chunk = parseInt(String(req.query.chunk || "").replace(/^c/i, ""), 10);
     const isChunk = chunk >= 1 && chunk <= 8;
     if (isChunk) tracks = tracks.filter((_, i) => i % 8 === chunk - 1);
     const rawQ = (req.query.q || "").trim();

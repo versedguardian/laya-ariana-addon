@@ -11,7 +11,8 @@
 // addon: https://laya-ariana-addon.vercel.app/vault/c1 ... /vault/c8
 
 module.exports = async (req, res) => {
-  const chunk = parseInt(req.query.chunk, 10);
+  // Accept chunk as "1" or "c1" — the public URLs use /vault/c1 ... /vault/c8.
+  const chunk = parseInt(String(req.query.chunk || "").replace(/^c/i, ""), 10);
   if (!(chunk >= 1 && chunk <= 8)) {
     return res.status(400).json({ error: "chunk must be 1-8" });
   }

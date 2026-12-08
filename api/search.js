@@ -56,6 +56,22 @@ async function loadTracks() {
   return cachedTracks;
 }
 
+// --- "Ariana Vault" living playlist ---------------------------------------
+// The Addons tab IS the dynamic playlist: it reads the live catalogue, so a
+// new track appears automatically after a push. These magic queries return
+// the whole catalogue in file order (era order, oldest to newest) with no
+// ranking, so searching "ariana vault" in Laya is the 152-track playlist.
+// (Laya still caps what it shows at 20 rows per search — that cap is in the
+// app, not here; the server always returns the full list.)
+const MAGIC_QUERIES = new Set([
+  "ariana vault",
+  "the ariana vault",
+  "vault",
+  "all",
+  "unreleased",
+  "ariana grande unreleased",
+]);
+
 // --- matching ---------------------------------------------------------------
 
 function norm(s) {
@@ -153,7 +169,7 @@ module.exports = async (req, res) => {
     const rawQ = (req.query.q || "").trim();
     const q = norm(rawQ);
     let out = tracks;
-    if (q) {
+    if (q && !MAGIC_QUERIES.has(q)) {
       const words = q.split(" ");
       const losslessFirst =
         String(req.query.quality || "").toUpperCase() === "LOSSLESS";

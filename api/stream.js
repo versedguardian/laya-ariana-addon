@@ -1,8 +1,9 @@
 // Vercel Serverless Function — Laya addon stream.
 // GET /stream/<id>  ->  { url, format, quality, audioQuality, codec, ... }
 // (rewritten from /stream/:id by vercel.json).
-// Catalogue: tracks.json bundled with the deployment (vercel.json
-// includeFiles); falls back to fetching it from GitHub Pages.
+// Catalogue: tracks.json is fetched live from GitHub Pages at request time
+// (5-minute cache); the bundled copy is only a fallback, so a stale bundle
+// can never hide newly added tracks.
 // All tracks are permanent direct files (pillows.su), so this just looks the
 // track up and hands back its URL. No yt-dlp, no expiry.
 
@@ -31,12 +32,18 @@ function loadBundled() {
 async function loadTracks() {
   const now = Date.now();
   if (cachedTracks && now - cachedAt < CACHE_TTL_MS) return cachedTracks;
+  // Fresh from Pages first — the bundled copy is only a fallback, so a
+  // deploy that ships a stale bundle can never hide newly added tracks.
+  try {
+    const r = await fetch(TRACKS_URL, { headers: { "Cache-Control": "no-cache" } });
+    if (r.ok) {
+      cachedTracks = await r.json();
+      cachedAt = now;
+      return cachedTracks;
+    }
+  } catch (_) {}
   cachedTracks = loadBundled();
-  if (!cachedTracks) {
-    const r = await fetch(TRACKS_URL);
-    if (!r.ok) throw new Error(`tracks.json fetch failed: ${r.status}`);
-    cachedTracks = await r.json();
-  }
+  if (!cachedTracks) throw new Error("tracks.json unavailable (Pages + bundle)");
   cachedAt = now;
   return cachedTracks;
 }

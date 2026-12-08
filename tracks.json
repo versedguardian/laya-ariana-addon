@@ -2023,9 +2023,7 @@
     "streamURL": "https://api.pillows.su/api/download/747814cbe6d741acc6d7459a1c19d43d",
     "uw_uuid": "2abbbd29-54b5-4a35-b371-73686c7b51b3",
     "source": "unreleased.world/pillows",
-    "features": [
-      "KaMillion"
-    ]
+    "features": "KaMillion"
   },
   {
     "id": "ariana-petal",
@@ -2278,9 +2276,7 @@
     "streamURL": "https://api.pillows.su/api/download/c667db0cccf8dea3781afff114b68313",
     "uw_uuid": "df151ff1-c3a6-4c31-9e0d-ae0d5b63e508",
     "source": "unreleased.world/pillows",
-    "features": [
-      "Carmen Reece"
-    ]
+    "features": "Carmen Reece"
   },
   {
     "id": "ariana-mane-thang",
@@ -2751,8 +2747,6 @@
     "streamURL": "https://api.pillows.su/api/download/2c105344ec22c37da4f4bc6552ee879c",
     "uw_uuid": "e333e345-d890-435a-863f-94a18c8bbb55",
     "source": "unreleased.world/pillows",
-    "features": [
-      "Leon Thomas III"
-    ]
+    "features": "Leon Thomas III"
   }
 ]

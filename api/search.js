@@ -59,7 +59,9 @@ async function loadTracks() {
 // --- matching ---------------------------------------------------------------
 
 function norm(s) {
-  return (s || "")
+  // Coerce: a non-string value (e.g. a features array) must never throw and
+  // take down the whole search — one bad record broke every query in v1.1.0.
+  return String(s == null ? "" : s)
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, " ")
     .replace(/\s+/g, " ")

@@ -165,14 +165,7 @@ function publicTrack(t) {
 
 module.exports = async (req, res) => {
   try {
-    let tracks = await loadTracks();
-    // Ariana Vault chunking: Laya caps each addon at 20 search rows, so the
-    // catalogue is dealt across 8 chunk-addons (chunk c holds tracks c, c+8,
-    // c+16, ... in file order). Laya interleaves chunk results round-robin,
-    // which reassembles the full catalogue in era order. See api/manifest.js.
-    const chunk = parseInt(String(req.query.chunk || "").replace(/^c/i, ""), 10);
-    const isChunk = chunk >= 1 && chunk <= 8;
-    if (isChunk) tracks = tracks.filter((_, i) => i % 8 === chunk - 1);
+    const tracks = await loadTracks();
     const rawQ = (req.query.q || "").trim();
     const q = norm(rawQ);
     let out = tracks;
@@ -193,7 +186,7 @@ module.exports = async (req, res) => {
         .filter((x) => x.s > 0)
         .sort((a, b) => b.s - a.s || a.i - b.i)
         .map((x) => x.t);
-      if (out.length === 0 && !isChunk) await recordMiss(q);
+      if (out.length === 0) await recordMiss(q);
     }
     res.setHeader("Content-Type", "application/json");
     res.setHeader("Cache-Control", "s-maxage=300");
